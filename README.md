@@ -15,7 +15,8 @@ X(ω) / X_static = k / sqrt((k - m·ω²)² + (c·ω)²)
 |------|-------------|
 | `spring_mass_damper.py` | Static plot of the normalized displacement vs. frequency (log-x). |
 | `spring_mass_damper_animation.py` | Two-panel live animation: oscillating mass + moving dot on the response curve. |
-| `quarter_car_animation.py` | Full quarter-car model: scrolling road → tire → spring/damper → car body, synced with the live frequency-response graph. |
+| `quarter_car_animation.py` | Single-mass quarter-car model: scrolling road → tire → spring/damper → car body, synced with the live frequency-response graph. |
+| `quarter_car_2dof_animation.py` | Full 2-DOF model (sprung + unsprung mass, `k_tire = 150000 N/m`, `m_u = 50 kg`). Shows **both** resonances — body bounce (~1.13 Hz) and wheel hop (~9.8 Hz) — with a color-coded dynamic-wheel-load (grip safety) curve. |
 
 ## Requirements
 
